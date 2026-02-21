@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PhonePe Transaction Analyzer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>PhonePe Transaction Analyzer</h1>
+    <p class="subtitle">Upload your PhonePe CSV statement</p>
+
+    <div class="upload-box">
+        <input type="file" id="fileInput">
+        <button onclick="analyze()">Analyze</button>
+    </div>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Spending</h3>
+            <p id="spending">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Income</h3>
+            <p id="income">₹0</p>
+        </div>
+
+        <div class="card">
+            <h3>Net Balance</h3>
+            <p id="balance">₹0</p>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="myChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
